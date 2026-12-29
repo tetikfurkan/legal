@@ -3,7 +3,7 @@ title: Tessera — Gizlilik Politikası / Privacy Policy
 ---
 # Tessera: Gizlilik Politikası
 
-*Son güncelleme: 27 Aralık 2026*
+*Son güncelleme: 29 Aralık 2026*
 
 Tessera, Tetik Games tarafından geliştirilen bir mobil oyundur ("Oyun"). Bu politika Oyun'un hangi verileri neden işlediğini açıklar. 6698 sayılı KVKK ve GDPR kapsamındaki haklarınız saklıdır.
 
@@ -19,7 +19,11 @@ Tessera, Tetik Games tarafından geliştirilen bir mobil oyundur ("Oyun"). Bu po
 - **Kullanım verileri.** Nasıl oynadığınız (oturum süresi, bölüm, yükseltmeler), cihaz bilgileri, bir cihaz kimliği ve IP'den anlaşılan ülke Unity Analytics'e gider. Oyuncu adınız gönderilmez. İzni Ayarlar'dan istediğiniz zaman kapatabilirsiniz.
 
 ## Reklam, satın alma ve paylaşım
-Oyun'un mağaza sürümünde reklam ve uygulama içi satın alma yoktur. Verileri satmayız. Veriler yukarıdaki hizmetler için Unity Technologies ([politika](https://unity.com/legal/game-player-and-app-user-privacy-policy)) ve Google ([politika](https://policies.google.com/privacy)) tarafından işlenir.
+- **Ödüllü reklamlar.** Reklam yalnızca bir reklam düğmesine bastığınızda açılır. Reklamlar Unity'nin ağlarından gelir (LevelPlay, ironSource Ads, Unity Ads). Reklamı göstermek, ölçmek ve sahte gösterimleri önlemek için bu ağlar reklam kimliğinizi, IP adresinizi (yaklaşık konum), cihaz bilgilerinizi ve reklamla etkileşiminizi işler ve reklamverenlerle paylaşabilir.
+- **Kişisel reklamlar yalnızca izin verirseniz.** İlk reklamdan önce sorarız. Genel reklamları seçerseniz ödülünüz değişmez; vazgeçerseniz reklam ağları hiç çalışmaz. Kararınızı Ayarlar > Kişisel reklamlar'dan istediğiniz zaman değiştirebilir, reklam kimliğinizi telefonunuzun ayarlarından silebilirsiniz.
+- **Satın alma.** Oyunda uygulama içi satın alma yoktur.
+
+Verileri para karşılığı satmayız. Veriler yukarıdaki hizmetler için Unity Technologies ([politika](https://unity.com/legal/game-player-and-app-user-privacy-policy)) ve Google ([politika](https://policies.google.com/privacy)) tarafından işlenir.
 
 ## Verilerinizi silme
 - **Oyunda:** Ayarlar > Verilerimi sil. Hesabınız, bulut kaydınız ve cihazdaki oyununuz silinir, analitik verileriniz için Unity'ye silme isteği gider.
@@ -35,7 +39,7 @@ Oyun 13 yaşından küçük çocuklara yönelik değildir ve bilerek onlardan ve
 
 # Tessera: Privacy Policy (English)
 
-*Last updated: December 27, 2026*
+*Last updated: December 29, 2026*
 
 Tessera is a mobile game by Tetik Games (the "Game"). This policy explains what data the Game processes and why. Your rights under GDPR and KVKK apply.
 
@@ -51,7 +55,11 @@ Tessera is a mobile game by Tetik Games (the "Game"). This policy explains what 
 - **Usage data.** How you play (session length, stage, upgrades), device information, a device ID and the country derived from your IP address go to Unity Analytics. Your player name is not sent. You can turn this off in Settings at any time.
 
 ## Ads, purchases and sharing
-The store version of the Game has no ads and no in-app purchases. We do not sell data. Data is processed for the services above by Unity Technologies ([policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)) and Google ([policy](https://policies.google.com/privacy)).
+- **Rewarded ads.** An ad opens only when you press an ad button. Ads come from Unity's networks (LevelPlay, ironSource Ads, Unity Ads). To show and measure ads and to prevent fraud, these networks process your advertising ID, IP address (approximate location), device information and how you interact with the ad, and may share them with advertisers.
+- **Personal ads only with your consent.** We ask before the first ad; the ad networks do not start before you choose. If you choose general ads, your reward is the same. You can change this at any time in Settings > Personal ads, and you can delete your advertising ID in your phone's settings.
+- **Purchases.** The Game has no in-app purchases.
+
+We do not sell your data for money. Data is processed for the services above by Unity Technologies ([policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)) and Google ([policy](https://policies.google.com/privacy)).
 
 ## Deleting your data
 - **In the Game:** Settings > Delete my data. Your account, cloud save and the game on your device are deleted, and a deletion request for your analytics data goes to Unity.
